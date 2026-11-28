@@ -22,6 +22,7 @@ return {
 					typescriptreact = { "biome" },
 					["typescript.tsx"] = { "biome" },
 					go = { "gofumpt", "goimports", "golines" },
+					gleam = { "gleam" },
 					inko = { "inkofmt" },
 					svelte = { "biome" },
 					json = { "biome" },
@@ -33,7 +34,7 @@ return {
 					lua = { "stylua" },
 					swift = { "swiftformat" },
 					python = { "isort", "ruff" },
-					-- php = { "intelephense" },
+					php = { "intelephense" },
 					vue = { "biome" },
 					shell = { "shfmt" },
 					sh = { "shfmt" },
@@ -42,9 +43,8 @@ return {
 				},
 
 				format_on_save = {
-					lsp_fallback = true,
-					async = false,
-					timeout_ms = 500,
+					lsp_format = "fallback",
+					timeout_ms = 2000,
 				},
 			})
 		end,
